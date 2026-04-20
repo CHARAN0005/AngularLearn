@@ -1,0 +1,6 @@
+<!-- <p>todo works!</p>
+<h1>{{todoItem()[0].name}}</h1> -->
+@for ( todo of todoItem();track $index;let i=$index)
+{
+        <p>{{todo.name}}-{{i}}</p>
+}

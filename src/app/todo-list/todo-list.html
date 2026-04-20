@@ -1,0 +1,25 @@
+
+
+<form >
+<label>Search todo : </label>
+<input name="searchTerm" [(ngModel)]="searchTerm" placeholder="enter a todo" type="text"> 
+
+</form>
+
+
+
+@for (item of todoItem()| filterPipes : searchTerm(); track item.userId) {
+  <li class="a"
+      appHighlight
+      [todo]="item"
+      [isCompleted]="item.completed"
+      (todoToggled)="updateTodo($event)">
+
+    <input type="checkbox"
+           [checked]="item.completed"
+           (change)="updateTodo(item)">
+
+    <p>{{ item.title | uppercase }}</p>
+
+  </li>
+}

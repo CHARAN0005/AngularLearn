@@ -1,0 +1,31 @@
+nav{
+    color:rgb(32, 95, 177);
+    background-color: rgb(167, 204, 223);
+    border: 1px solid black ;
+    border-radius: 10px;
+    /* padding:20px; */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    
+ 
+}
+ul{
+    list-style-type: none;
+
+}
+span{
+    font-size:30px ;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 20px;
+}
+li{
+    padding-right: 40px;
+    font-size:30px ;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+span:hover,li:hover
+{
+    cursor: pointer;
+}

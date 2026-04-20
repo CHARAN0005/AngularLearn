@@ -1,0 +1,15 @@
+section{
+    background-color: rgb(133, 167, 180);
+    color:rgb(30, 31, 31);
+    padding: 20px;
+    height: 100vh;
+    border: 2px solid  black;
+    border-radius: 10px;
+}
+main{
+    margin-top: 2px;
+}
+.Click:hover{
+    cursor: pointer;
+
+}
